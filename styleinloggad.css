@@ -1,0 +1,13 @@
+.Hyr-sparkcykel {
+  background-color: #f78400;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  padding: 40px;
+}
+
+.sparkcykel-bilder {
+  width: 300px;
+  height: 300px;
+  margin-bottom: 20px;
+}

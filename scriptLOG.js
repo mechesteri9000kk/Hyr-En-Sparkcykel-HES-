@@ -11,8 +11,8 @@ loginButton.addEventListener('submit', function(event) {
     console.log('Password:', password);
 
 
-    if (username === 'test' && password === 'hej123') {
-        window.location.href = 'index.html'; 
+    if (username == 'test' && password == 'hej123') {
+        window.location.href = 'inloggad.html?username=' + encodeURIComponent(username) + '&password=' + encodeURIComponent(password); 
     }
 
     else {
