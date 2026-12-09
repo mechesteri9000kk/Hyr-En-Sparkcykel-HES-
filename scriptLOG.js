@@ -1,7 +1,7 @@
 
-const loginButton = document.getElementById('loginButton');
+const loginForm = document.getElementById('loginForm');
 
-loginButton.addEventListener('submit', function(event) {
+loginForm.addEventListener('submit', function(event) {
     event.preventDefault(); 
 
     const username = document.getElementById('username').value;
@@ -12,7 +12,7 @@ loginButton.addEventListener('submit', function(event) {
 
 
     if (username == 'test' && password == 'hej123') {
-        window.location.href = 'inloggad.html?username=' + encodeURIComponent(username) + '&password=' + encodeURIComponent(password); 
+        window.location.href = 'inloggad.html'; 
     }
 
     else {

@@ -1,17 +1,24 @@
 const hyraKnapp = document.getElementById("hyra-knapp");
+
 let hyrdasparkcykel = 0;
+
 const hyrdaText = document.getElementById("hyrda-text");
+
 const antalminuter = document.getElementById("antal-minuter");
+
 const timer = document.getElementById("timer");
 
+let countdownInterval;
 
-    let sekunder_kvar = antalminuter.value;
-function updateTimer(sekunder_kvar) {sekunder_kvar / 60 
+function updateTimer(sekunder_kvar) {
 
-
-Math.floor(sekunder_kvar / 60);
+     const minuter = Math.floor(sekunder_kvar / 60);
+     const sekunder = sekunder_kvar % 60;
+     timer.innerHTML = "tid kvar: " + minuter + "min"  +"  "+ sekunder + "sek";
 
 };
+
+
 
 
 
@@ -24,12 +31,34 @@ hyraKnapp.addEventListener("click", function() {
     if (hyrdasparkcykel == 1 ) {
         hyrdaText.innerHTML = "Du har hyrt 1 sparkcykel kan inte hyra mer.";
     }
-    else if (antalminuter.value >= 1) {
+
+
+   else  if (antalminuter.value >= 1) {
         hyrdasparkcykel++;
         hyrdaText.innerHTML = "Du har hyrt " + hyrdasparkcykel + " sparkcyklar.";
-        numer = (antalminuter.value * 60);
+        let sekunder_kvar = antalminuter.value * 60;
         updateTimer(sekunder_kvar);
-    }
+
+
+        countdownInterval = setInterval(function() {
+            sekunder_kvar--;
+            updateTimer(sekunder_kvar);
+          
+            
+
+if (sekunder_kvar <= 0) {
+clearInterval(countdownInterval);
+hyrdaText.innerHTML = "Din hyra är slut.";
+ hyrdasparkcykel = 0
+
+}
+
+
+    }, 1000);
+
+}
+
+
     else {
         hyrdaText.innerHTML = "Ange ett giltigt antal minuter.";
     }

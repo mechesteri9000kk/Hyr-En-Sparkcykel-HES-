@@ -39,3 +39,23 @@
   width: 300px;
   height: 300px;
 }
+
+@media screen and (max-width: 500px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .buttons {
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  }
+
+  
+
+
+ 
+}
