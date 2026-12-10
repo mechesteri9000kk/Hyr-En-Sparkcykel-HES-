@@ -1,8 +1,17 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+
 .login-container {
   display: flex;
   justify-content: center;
   align-items: center;
- height: 600px;
+ height: 800px;
  width: 100%;
   background-color: rgb(255, 139, 7);
   gap: 30px;
@@ -44,6 +53,9 @@
   .login-container {
     flex-direction: column;
     height: auto;
+
+
+    
   }
   .buttons {
     width: 80%;

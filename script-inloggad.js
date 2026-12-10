@@ -1,14 +1,22 @@
 const hyraKnapp = document.getElementById("hyra-knapp");
-
 let hyrdasparkcykel = 0;
+
+
 
 const hyrdaText = document.getElementById("hyrda-text");
 
-const antalminuter = document.getElementById("antal-minuter");
 
+const antalminuter = document.getElementById("antal-minuter");
 const timer = document.getElementById("timer");
 
+
+
+
 let countdownInterval;
+
+
+
+
 
 function updateTimer(sekunder_kvar) {
 
