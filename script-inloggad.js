@@ -56,8 +56,9 @@ hyraKnapp.addEventListener("click", function() {
 
 if (sekunder_kvar <= 0) {
 clearInterval(countdownInterval);
-hyrdaText.innerHTML = "Din hyra är slut.";
  hyrdasparkcykel = 0
+let betala = antalminuter.value;
+hyrdaText.innerHTML = "Din hyra är slut. Du har betalat för " + betala + " kr";
 
 }
 
